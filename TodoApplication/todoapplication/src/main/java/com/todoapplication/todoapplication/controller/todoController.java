@@ -47,5 +47,15 @@ public String deleteTodo(@PathVariable Long id){
    public List<TodoModel> createBulkTodos(@RequestBody List<TodoModel> todos){
       return TodoService.createBulkTodos(todos);
    }
+   @PutMapping("/bulk")
+public List<TodoModel> updateBulkTodos(@RequestBody List<TodoModel> todos) {
+    return todoService.updateBulkTodos(todos);
+}
+
+@DeleteMapping("/bulkdelete")
+public String deleteBulkTodos(@RequestBody List<String> ids) {
+    todoService.deleteBulkTodos(ids);
+    return "Bulk delete successful";
+}
 }
 

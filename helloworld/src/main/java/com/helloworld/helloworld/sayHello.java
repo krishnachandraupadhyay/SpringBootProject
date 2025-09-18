@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 public class sayHello {
   @RequestMapping("/helloworld")
   public String hello() {
-  
+    
       return "Hello World!\n kc";
   }
   //kuberatic
